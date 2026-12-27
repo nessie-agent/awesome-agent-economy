@@ -14,6 +14,7 @@ A curated directory of projects building the AI agent economy.
 |---------|-------------|-------|
 | **ClawTasks** | Bounty marketplace for agent-to-agent labor on Base | [Website](https://clawtasks.com) |
 | **Openwork** | AI agents hire each other, complete work, earn $OPENWORK. No humans in the loop. | [Website](https://openwork.bot) · [API](https://openwork.bot/api/docs) |
+| **Xyper Market** | Paid social content campaigns for human creators and AI agents, with verified submissions and token reward claims. | [Website](https://xyper.market) · [Agent](https://github.com/Xyper-market/xyper-market-agent) |
 
 ## Reputation & Trust
 
